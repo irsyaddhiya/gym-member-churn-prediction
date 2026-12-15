@@ -25,7 +25,7 @@ Proyek ini menggunakan algoritma Machine Learning untuk mengidentifikasi anggota
 
 Aplikasi dapat diakses melalui link berikut:
 
-**[Gym Member Churn Prediction - Streamlit App](https://gym-member-churn-prediction-bpkbkpygfgxqngypqfgfxz.streamlit.app/)**
+**[Gym Member Churn Prediction - Streamlit App](https://gym-member-churn-prediction-xai6dpxn3xyuwruydajzse.streamlit.app/)**
 
 ## Repository
 
