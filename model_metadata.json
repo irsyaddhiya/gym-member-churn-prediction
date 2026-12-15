@@ -1,0 +1,43 @@
+{
+  "model_name": "Random Forest Classifier",
+  "target_mapping": {
+    "No": 0,
+    "Yes": 1
+  },
+  "features": [
+    "Age",
+    "Gender",
+    "Membership_Type",
+    "Favorite_Exercise",
+    "Avg_Workout_Duration_Min",
+    "Avg_Calories_Burned",
+    "Total_Weight_Lifted_kg",
+    "Visits_Per_Month",
+    "Membership_Duration_Days",
+    "Days_Since_Last_Visit"
+  ],
+  "numeric_features": [
+    "Age",
+    "Avg_Workout_Duration_Min",
+    "Avg_Calories_Burned",
+    "Total_Weight_Lifted_kg",
+    "Visits_Per_Month",
+    "Membership_Duration_Days",
+    "Days_Since_Last_Visit"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Membership_Type",
+    "Favorite_Exercise"
+  ],
+  "snapshot_date_used_for_training": "2025-07-11",
+  "best_params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 2,
+    "model__n_estimators": 100
+  },
+  "best_cv_f1": 0.931111111111111,
+  "training_rows": 150,
+  "note": "Model deployment artifact is a scikit-learn Pipeline serialized with joblib. It is not a PyTorch .pth file."
+}

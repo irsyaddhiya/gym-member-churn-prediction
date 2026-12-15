@@ -1,0 +1,5 @@
+Model: Random Forest Classifier
+Rows: 150
+Snapshot date: 2025-07-11
+Best CV F1: 0.9311
+Best params: {'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__min_samples_split': 2, 'model__n_estimators': 100}
